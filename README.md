@@ -60,7 +60,7 @@ Split the dataset into training and testing sets (70% train, 30% test).
 
 Trained KNeighborsClassifier with different values of K.
 
-Chose optimal K based on test performance.
+Chosen optimal K based on test performance.
 
   **4. Model Evaluation**
 
