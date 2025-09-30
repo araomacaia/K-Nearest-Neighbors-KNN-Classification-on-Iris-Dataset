@@ -1,6 +1,6 @@
 # 🧠 K-Nearest Neighbors (KNN) Classification
 ---
-<img width="1024" height="936" alt="Thumnail3" src="https://github.com/user-attachments/assets/2dc51fe6-4063-47d4-97d7-14e96151ea85" />
+<img width="824" height="636" alt="Thumnail3" src="https://github.com/user-attachments/assets/2dc51fe6-4063-47d4-97d7-14e96151ea85" />
 
 ---
 ## 📌 Project Overview
@@ -69,11 +69,11 @@ Chosen optimal K based on test performance.
 Confusion matrix and classification report were generated.
 
 **📊 Confusion Matrix**
-<img width="1531" height="800" alt="knn_confusion_matrix" src="https://github.com/user-attachments/assets/66a0ad81-aff3-40be-a72d-d771742f86d7" />
+<img width="1031" height="600" alt="knn_confusion_matrix" src="https://github.com/user-attachments/assets/66a0ad81-aff3-40be-a72d-d771742f86d7" />
 
 
  **📈 Accuracy vs K Plot**
-<img width="2590" height="834" alt="knn_k_vs_accuracy" src="https://github.com/user-attachments/assets/5cd3d7a5-a708-420b-bdc1-57081a576acc" />
+<img width="1590" height="634" alt="knn_k_vs_accuracy" src="https://github.com/user-attachments/assets/5cd3d7a5-a708-420b-bdc1-57081a576acc" />
 
 
   **5. Decision Boundary Visualization**
@@ -81,7 +81,7 @@ Confusion matrix and classification report were generated.
 Visualized how KNN separates classes in a 2D feature space.
 
 **🖼️ Decision Boundary**
-<img width="2532" height="934" alt="knn_decision_boundary" src="https://github.com/user-attachments/assets/409f8899-0108-411c-ae6a-0b5721bdcbbc" />
+<img width="1532" height="634" alt="knn_decision_boundary" src="https://github.com/user-attachments/assets/409f8899-0108-411c-ae6a-0b5721bdcbbc" />
 
 ---
 ## 📊 Results
